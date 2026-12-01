@@ -1346,6 +1346,56 @@ export default async function BlogDetailsPage({ params }: Props) {
     };
   }
 
+  // Blog 24
+  if (slug === "securing-scaffold-platforms-against-wind") {
+    faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What are the wind load requirements for scaffolding in the UAE?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Requirements come from the scaffold design for the specific site and height, together with applicable standards and authority rules, not from one fixed number. Check the project's temporary works design and the current local authority requirements before setting limits or deciding how the structure is tied and covered.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How often should scaffold ties be inspected after strong winds?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Ties should be checked after any high-wind event before use resumes, on top of the routine inspections the site procedure requires. The frequency of those routine checks is set by the site's inspection regime and the competent person, so follow that regime rather than a general interval.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Who decides whether a scaffold is safe to use again after a high-wind event?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The competent person or inspector named under the site's procedure makes that decision. Supervisors do not restart work on the scaffold until that sign-off has been given, whatever the pressure on the programme or how calm the weather appears. The decision rests on a documented inspection, not on a visual impression from the ground.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is debris netting safer than solid sheeting in windy conditions?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Netting generally lets more air through than solid sheeting, but it still adds load compared with an uncovered scaffold. Neither is automatically safer. The scaffold design must account for whichever covering is used, with ties and bracing set accordingly. Check the covering for tears and loose fixings regularly either way.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Should a scaffold be re-inspected after a sandstorm or heavy rain even if the wind has dropped?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Any severe weather event that could have affected stability should prompt a check, including dust, rain, and changes to ground conditions. Follow the site's inspection procedure, because settled ground and wet or dusty boards can matter even after the wind has eased.",
+          },
+        },
+      ],
+    };
+  }
+  
   return (
     <>
       <Script
