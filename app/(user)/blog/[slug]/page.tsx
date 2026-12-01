@@ -1395,7 +1395,43 @@ export default async function BlogDetailsPage({ params }: Props) {
       ],
     };
   }
-  
+
+
+  // Blog 25
+  if (slug === "scaffolding-for-bridge-inspection-uae") {
+    faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What type of scaffolding is used for bridge inspection and repair in the UAE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ringlock scaffolding lists bridges among its UAE applications, and staircase access scaffolding includes bridge projects. Cuplock is used for infrastructure work, while tube and fitting scaffolding suits maintenance and complex layouts. The choice depends on project requirements, structure type and access conditions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between scaffolding contracting and rental?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scaffolding contracting covers design, supply, erection, supervision, inspection and dismantling, including execution and on-site management. Scaffolding rental typically involves the supply of materials. The right service depends on the scope of work and the level of scaffolding support required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas of the UAE does Quad Dream serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quad Dream serves Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain. The company supports mobilisation from its Dubai yard for scaffolding requirements across these locations."
+          }
+        }
+      ]
+    };
+  }
+
+
   return (
     <>
       <Script
