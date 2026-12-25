@@ -1481,6 +1481,56 @@ export default async function BlogDetailsPage({ params }: Props) {
     };
   }
 
+  // Blog - 27
+  if (slug === "scaffold-base-preparation") {
+    faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What ground conditions should be checked before scaffolding is erected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the supporting surface, ground conditions, drainage and any water exposure around the proposed scaffold location. The design should assess the base bearing pressures against the confirmed site conditions and the loads the scaffold will transfer to the ground."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a scaffold base jack or socket base do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A base jack or socket base is installed at ground level to support a scaffold standard and form part of the load transfer arrangement. Its suitability depends on the component specification, scaffold configuration and supporting ground."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does a scaffold need a custom design because of the ground?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A custom design may be needed when the ground conditions prevent standard base plate installation. The supplier and responsible engineer should assess the site and confirm a suitable arrangement before erection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should a scaffold base be checked after rain or strong wind?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A competent person should check the base for movement after severe weather or any event that may have affected the supporting ground. Inspection is also required before use, after modifications, after periods without use and following impact or damage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who inspects scaffolding under rental and under contracting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under rental, inspection and tagging are the client's responsibility. Under contracting, the scaffolding contractor's competent person handles these tasks as part of the agreed service scope. The project requirements and applicable authority rules should also be confirmed."
+          }
+        }
+      ]
+    };
+  }
+
 
   return (
     <>
