@@ -1431,6 +1431,56 @@ export default async function BlogDetailsPage({ params }: Props) {
     };
   }
 
+  // Blog - 26
+  if (slug === "scaffold-tagging-system") {
+    faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a red scaffold tag mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A red tag means do not access or use the scaffold or the marked section. It stays out of use until it has been corrected, inspected and re-tagged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles scaffold tagging under a rental arrangement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The client is responsible for inspection and tagging, according to Quad Dream’s rental vs contracting comparison. The client’s team or sub-labour also erects the scaffold. Because arrangements can differ, confirm in writing who inspects and tags."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles it under scaffolding contracting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under scaffolding contracting, inspection and tagging are handled by the contractor’s competent person. The contractor’s certified scaffolders also carry out the erection, so the party that built the structure is the party that inspects it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can scaffolding rental include inspection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can, depending on the agreed scope. Confirm in writing whether inspection is included before the equipment is delivered. Details of what is supplied are on the scaffolding rental page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should a mobile tower be removed from service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A mobile tower should come out of service when damage or defects could compromise safety, such as missing locking pins or incomplete bracing. It should stay out of use until the defect is corrected and the required inspection is complete."
+          }
+        }
+      ]
+    };
+  }
+
 
   return (
     <>
